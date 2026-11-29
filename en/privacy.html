@@ -35,7 +35,7 @@
 <div class="wrap narrow doc">
 <div class="sheet">
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated: 27 November 2026. The Italian version is the original; this is a translation.</p>
+  <p class="muted">Last updated: 29 November 2026. The Italian version is the original; this is a translation.</p>
 
   <p class="lead">In short: the data you type into Medipop stays on your phone, encrypted. The developer does not receive it, cannot read it and has no server to keep it on. The only thing that can reach the developer is an e-mail that you decide to write.</p>
 
@@ -83,6 +83,8 @@
 
   <h3>Prescriptions (from version 1.2)</h3>
   <p>From version 1.2 you can keep prescriptions in Medipop: you take a photo of the pages or import a PDF. The same rules apply as for certificates: the pages are cleaned of hidden data and encrypted one by one; the text and the barcodes are read on the phone, without internet, and nothing is sent to anyone. Medipop suggests the date, the doctor, the prescription number, the validity and the medicines, and you confirm or correct them. For a new certificate or prescription, Medipop looks for the names of your profiles in the text it read, on the phone, to suggest whose the document is: nothing leaves the phone. When you share a prescription as a PDF, the PDF is outside Medipop and is not encrypted: whoever receives it can read it.</p>
+  <p>The QR code of a Swiss prescription contains the whole prescription. If the phone manages to read it, Medipop reads it on the phone, without internet, and shows you the data to compare with the sheet: patient and date of birth, date and number of the prescription, doctor and practice, medicines with doses and instructions, note. It compares the name and date of birth with the people you have saved, only on the phone, to choose the person and warn you if they do not match. Only when you tap "Use these data" are the date, number, doctor, medicines, note and the code entered into the prescription.</p>
+  <p>Medipop does not read or show other data that the doctor may have put in the code, such as address, telephone, e-mail or insurance card number. If, however, you save the prescription with that code, the original code stays in the encrypted database with all its content, including these other data, to show it again at the pharmacy, and it goes into the encrypted backups that contain that prescription. Medipop does not send it to anyone and does not check online either the signature or the status of the prescription.</p>
 
   <h3>Medicine cabinet (from version 1.2)</h3>
   <p>For each pack, Medipop keeps: the medicine, whose it is, the expiry date, the lot, how much is left, where you keep it and, if you like, photos (up to six), cleaned of hidden data and encrypted like the others. The name on the front of the pack, the printed code, the expiry date, the lot and, only when you record a purchase, the price are read from the photos on the phone, without internet. Everything stays on the phone, in the encrypted database. Expiry notices are notifications of the phone with a generic text that does not name the medicine.</p>
@@ -157,7 +159,7 @@
   <p>AES-256 encryption of the database and of backup files; the pages of certificates and prescriptions and the photos of cards and packs are encrypted like the database (AES-256-GCM, one key per photo); keys in the phone's protection system; app lock with fingerprint or PIN; no screenshots while the app is open (on Android) and no preview in recent apps. No system is perfect: on a rooted or jailbroken phone, or if someone knows your recovery code and has one of your backups, the data can be read. If you lose the recovery code and the phone, nobody, not even the developer, can give your data back.</p>
 
   <h2>Sources of the medicine list</h2>
-  <p>The list of medicine names inside the app is built from public sources (see the <a href="index.html#sources">home page</a>). It works without connecting to any service.</p>
+  <p>The list of medicine names inside the app is built from public sources (see the <a href="index.html#sources">home page</a>). It works without connecting to any service. Medipop remembers on this phone the last country chosen in the list of medicines: only the country, never the medicines searched for. It does not go into the backups.</p>
 
   <h2>Changes to this policy</h2>
   <p>If something changes, we will update this page and the date at the top. A change in how the app handles data would also be mentioned in the release notes.</p>

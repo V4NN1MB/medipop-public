@@ -147,13 +147,15 @@
 
   <details>
     <summary>¿Cómo leo el microchip de mi animal?</summary>
-    <p>Desde la versión 1.1. Abre el perfil del animal y ponte a editarlo. Junto al número de microchip, toca el botón para leerlo con la cámara y fotografía la etiqueta del pasaporte. Después comprueba el número leído. La foto solo sirve para leer el número y no se guarda.</p>
+    <p>Desde la versión 1.1. Abre el perfil del animal y ponte a editarlo. Junto al número de microchip, toca el botón para leerlo con la cámara y fotografía el pasaporte o la etiqueta con el código de barras. Después comprueba el número leído. La foto solo sirve para leer el número y no se guarda.</p>
+    <p>Desde la versión 1.2, el número del pasaporte también se lee en una foto: toca «Leer del pasaporte» y confirma el número. La foto no se guarda.</p>
   </details>
 
-  <details>
+  <details id="allergie">
     <summary>¿Puedo enseñar las alergias en otro idioma?</summary>
+    <p>Desde la versión 1.2. Primero edita el perfil y escribe las alergias en el campo «Alergias», una por línea. Medipop las guarda, pero no las compara con los medicamentos.</p>
     <ol>
-      <li>Desde la versión 1.2. En la ficha de la persona o del animal, en el recuadro «Alergias», toca «Texto para traducir».</li>
+      <li>En la ficha de la persona o del animal, en el recuadro «Alergias», toca «Texto para traducir».</li>
       <li>Lee el texto y los avisos, y después marca «Entendido: reviso yo el texto y la traducción».</li>
       <li>Con «Copiar» o «Compartir», pasa el texto al traductor que prefieras. Medipop borra el texto copiado en un máximo de 2 minutos.</li>
       <li>Comprueba que en la traducción estén todas las líneas, en el mismo orden. Si puedes, pide a alguien que conozca bien el idioma que la revise. Después, enséñala junto con el texto original.</li>
@@ -162,7 +164,7 @@
     <p><strong>Una traducción incorrecta puede ser peligrosa.</strong> Medipop no traduce el texto ni comprueba las traducciones. No asume ninguna responsabilidad por las traducciones ni, sobre todo, por las alergias: las que escribes, los posibles errores u omisiones y el uso que se haga de ellas. Eliges el traductor bajo tu responsabilidad. Se mantienen los derechos que la ley no permite excluir, por ejemplo, en caso de daños personales.</p>
   </details>
 
-  <details>
+  <details id="ricette">
     <summary>¿Cómo añado una receta?</summary>
     <p>Desde la versión 1.2. Ve a «Añadir al diario», «Receta» y añade las páginas fotografiándolas o importando un PDF.</p>
     <ul>
@@ -170,6 +172,7 @@
       <li>Para volver a ver el código de barras en grande en la pantalla, toca «Mostrar el código».</li>
       <li>Desde un medicamento recetado, «Crear el tratamiento» abre un tratamiento con ese medicamento y la dosis tal como está escrita en la receta: compruébalos. Las horas las añades tú. Medipop no calcula las dosis.</li>
       <li>Puedes compartir la receta como PDF. El PDF compartido no está cifrado: quien lo recibe puede leerlo.</li>
+      <li>Al modificar una receta puedes cambiar de quién es, como en un certificado: pasa a la otra persona con sus páginas y sus medicamentos.</li>
       <li>Las recetas, con sus páginas, están en las copias cifradas como todo lo demás.</li>
     </ul>
     <p>Es una copia personal: que una farmacia acepte una copia depende del país y del tipo de receta. Conserva el original.</p>
@@ -213,6 +216,7 @@
   <details>
     <summary>¿Cómo añado un medicamento a una enfermedad?</summary>
     <p>Abre la enfermedad en el diario y toca «Añadir un medicamento»: la enfermedad ya está elegida, y como fecha de inicio puedes poner también un día pasado o futuro. El mismo botón está en la ficha de cada medicamento vinculado a esa enfermedad. Para parar un medicamento desde un día concreto, ábrelo y toca «Terminado otro día», y luego elige el último día en que hay que tomarlo. Si después de ese día había cambios de dosis, Medipop te pregunta primero si quieres quitarlos.</p>
+    <p>Para repetir un tratamiento sin volver a escribirlo todo, usa «Repetir este tratamiento».</p>
   </details>
 
   <details>
@@ -230,14 +234,17 @@
     <p>En la ficha de la enfermedad, en «Día a día», encuentras por orden de fecha el inicio de la enfermedad, cada medicamento empezado con su dosis, cada cambio de dosis, las visitas vinculadas, el último día de cada medicamento y el final de la enfermedad. La misma historia aparece en la ficha de cada medicamento vinculado. Toca la fila de un medicamento para editarlo.</p>
   </details>
 
-  <details>
+  <details id="farmacia">
     <summary>¿Cómo uso el botiquín?</summary>
-    <p>Desde la versión 1.2. Ve a Más, «Botiquín» y añade un envase. Puedes escribir los datos o partir de una foto: Medipop lee en el teléfono, sin internet, el pequeño código cuadrado impreso en el envase (lleva el producto, la caducidad y el lote) y, en Italia, también el código de barras de la etiqueta adhesiva de la farmacia; si no encuentra ninguno, prueba con la caducidad impresa. Comprueba siempre lo que ha leído antes de guardar.</p>
+    <p>Desde la versión 1.2. Ve a Más, «Botiquín» y añade un envase. Puedes escribir los datos o partir de una o varias fotos: Medipop lee en el teléfono, sin internet, el nombre escrito en el frente del envase, el código impreso (el código de barras, el pequeño código cuadrado o los números impresos, también en los envases de Suiza, España, Alemania y Austria; en Italia, además, la etiqueta adhesiva de la farmacia), la caducidad y el lote. El pequeño código cuadrado lleva el producto, la caducidad y el lote. Si Medipop no encuentra ningún código, prueba con la caducidad impresa. Comprueba siempre lo que ha leído antes de guardar.</p>
     <ul>
-      <li>De cada envase: el medicamento, de quién es (de toda la familia, de una persona o de un animal), la caducidad, el lote, cuánto queda, dónde lo guardas y, si quieres, una foto.</li>
-      <li>La lista muestra primero los envases caducados y luego los que caducan en menos de 30 días. Aparecen también en la pestaña «Hoy», en «Por caducar».</li>
+      <li>De cada envase: el medicamento, de quién es (de toda la familia, de una persona o de un animal), la caducidad, el lote, cuánto queda, dónde lo guardas y, si quieres, fotos (hasta seis: por ejemplo el frente y el lado con la caducidad).</li>
+      <li>Cada envase muestra un icono según su tipo (comprimidos, cápsulas, comprimidos efervescentes, jarabes, gotas, supositorios, polvos y sobres, sprays, aerosoles e inhaladores, cremas, inyecciones, parches, gotas para los ojos y los oídos): Medipop propone el tipo a partir del nombre del medicamento y puedes cambiarlo.</li>
+      <li>Un solo campo de búsqueda encuentra los envases por nombre, tipo (por ejemplo «jarabes»), persona, principio activo y lugar donde los guardas, y también por la enfermedad o la persona de los tratamientos en los que se usó ese medicamento.</li>
+      <li>La lista muestra primero los envases caducados y luego los que caducan en menos de 30 días. Aparecen también en la pestaña «Hoy», en «Por caducar». Cuando la caducidad de un envase ha pasado, su página lo dice con un aviso bien visible.</li>
       <li>Recibes un aviso 30 días antes de la caducidad y otro el mismo día, con un texto genérico que nunca nombra el medicamento. Puedes desactivarlo para cada envase.</li>
       <li>Desde un envase, toca «Empezar un tratamiento».</li>
+      <li>Desde «Añadir al diario», «Medicamento comprado» sigue los mismos pasos. Medipop lee también el precio impreso en el envase y te lo propone en el campo del precio, para que lo compruebes. Al guardar, el envase entra en el «Botiquín» y la compra en el diario (fecha, farmacia, precio).</li>
       <li>Los envases, con su foto, están en las copias cifradas. Un envase que es de toda la familia nunca va en una copia hecha para un círculo; el envase de una persona o de un animal del círculo, sí.</li>
     </ul>
   </details>

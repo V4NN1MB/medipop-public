@@ -147,13 +147,15 @@
 
   <details>
     <summary>How do I read my pet's microchip?</summary>
-    <p>From version 1.1. Open the pet's profile and start editing it. Next to the microchip number, tap the button to read it with the camera and take a photo of the label in the pet passport. Then check the number that was read. The photo is used only to read the number and is not kept.</p>
+    <p>From version 1.1. Open the pet's profile and start editing it. Next to the microchip number, tap the button to read it with the camera and take a photo of the pet passport or of the barcode label. Then check the number that was read. The photo is used only to read the number and is not kept.</p>
+    <p>From version 1.2, the passport number can be read from a photo too: tap "Read from the passport" and confirm the number. The photo is not kept.</p>
   </details>
 
-  <details>
+  <details id="allergie">
     <summary>Can I show allergies in another language?</summary>
+    <p>From version 1.2. First edit the profile and write the allergies in the "Allergies" field, one per line. Medipop keeps them but does not compare them with medicines.</p>
     <ol>
-      <li>From version 1.2. On the page of the person or pet, in the "Allergies" card, tap "Text to translate".</li>
+      <li>On the page of the person or pet, in the "Allergies" card, tap "Text to translate".</li>
       <li>Read the text and the warnings, then tick "I understand: I check the text and the translation myself".</li>
       <li>With "Copy" or "Share", pass the text to the translator you prefer. Medipop clears the copied text within 2 minutes.</li>
       <li>Check that every line is in the translation, in the same order. If you can, have it read by someone who knows the language well. Then show it together with the original text.</li>
@@ -162,7 +164,7 @@
     <p><strong>A wrong translation can be dangerous.</strong> Medipop does not translate the text and does not check translations. It accepts no responsibility for translations or, above all, for allergies: for the ones you write, for any mistakes or omissions, and for how they are used. You choose the translator at your own responsibility. Rights that the law does not allow to be excluded still apply, for example in case of personal injury.</p>
   </details>
 
-  <details>
+  <details id="ricette">
     <summary>How do I add a prescription?</summary>
     <p>From version 1.2. Go to "Add to the diary", "Prescription" and add the pages by taking a photo or importing a PDF.</p>
     <ul>
@@ -170,6 +172,7 @@
       <li>To see the barcode again, large, on the screen, tap "Show the code".</li>
       <li>From a prescribed medicine, "Create the treatment" opens a treatment with that medicine and the dose as it is written in the prescription: check them. You add the times. Medipop does not work out doses.</li>
       <li>You can share the prescription as a PDF. The shared PDF is not encrypted: whoever receives it can read it.</li>
+      <li>When you edit a prescription you can change whose it is, as with a certificate: it passes to the other person with its pages and medicines.</li>
       <li>Prescriptions, with their pages, are in the encrypted backups like everything else.</li>
     </ul>
     <p>It is a personal copy: whether a pharmacy accepts a copy depends on the country and on the kind of prescription. Keep the original.</p>
@@ -213,6 +216,7 @@
   <details>
     <summary>How do I add a medicine to an illness?</summary>
     <p>Open the illness in the diary and tap "Add a medicine": the illness is already chosen, and as the start date you can also put a past or future day. The same button is in the sheet of every medicine linked to that illness. To stop a medicine from a certain day, open it and tap "Finished on another day", then choose the last day it is to be taken. If there were dose changes after that day, Medipop first asks you whether to remove them.</p>
+    <p>To repeat a treatment without retyping everything, use "Repeat treatment".</p>
   </details>
 
   <details>
@@ -230,14 +234,17 @@
     <p>In the sheet of the illness, under "Day by day", you find in date order the start of the illness, each medicine started with its dose, each dose change, the linked visits, the last day of each medicine and the end of the illness. The same history appears in the sheet of every linked medicine. Tap the row of a medicine to edit it.</p>
   </details>
 
-  <details>
+  <details id="farmacia">
     <summary>How do I use the medicine cabinet?</summary>
-    <p>From version 1.2. Go to More, "Medicine cabinet" and add a pack. You can type the details or start from a photo: Medipop reads on the phone, without internet, the small square code printed on the pack (it carries the product, the expiry date and the lot) and, in Italy, also the barcode of the pharmacy sticker; if it finds neither, it tries the printed expiry date. Always check what was read before saving.</p>
+    <p>From version 1.2. Go to More, "Medicine cabinet" and add a pack. You can type the details or start from one or more photos: Medipop reads on the phone, without internet, the name on the front of the pack, the printed code (the barcode, the small square code or the printed numbers, also on packs from Switzerland, Spain, Germany and Austria; in Italy also the pharmacy sticker), the expiry date and the lot. The small square code carries the product, the expiry date and the lot. If Medipop finds no code, it tries the printed expiry date. Always check what was read before saving.</p>
     <ul>
-      <li>For each pack: the medicine, whose it is (the whole family, or one person or pet), the expiry date, the lot, how much is left, where you keep it and, if you like, a photo.</li>
-      <li>The list shows expired packs first, then those expiring within 30 days. They also appear in the "Today" tab, under "Expiring".</li>
+      <li>For each pack: the medicine, whose it is (the whole family, or one person or pet), the expiry date, the lot, how much is left, where you keep it and, if you like, photos (up to six: for example the front and the side with the expiry date).</li>
+      <li>Each pack shows an icon for its kind (tablets, capsules, effervescent tablets, syrups, drops, suppositories, powders and sachets, sprays, aerosols and inhalers, creams, injections, patches, eye and ear drops); Medipop suggests the kind from the medicine's name, and you can change it.</li>
+      <li>One search field finds packs by name, kind (for example "syrups"), person, active substance and where you keep them, and also by the illness or the person of the treatments in which that medicine was used.</li>
+      <li>The list shows expired packs first, then those expiring within 30 days. They also appear in the "Today" tab, under "Expiring". When a pack is past its expiry date, its page says so in a clearly visible notice.</li>
       <li>You get one notice 30 days before the expiry and one on the day itself, with a generic text that never names the medicine. You can switch it off for each pack.</li>
       <li>From a pack, tap "Start a treatment".</li>
+      <li>From "Add to the diary", "Medicine purchased" follows the same steps. Medipop also reads the price printed on the pack and suggests it in the price field, for you to check. When you save, the pack goes into the "Medicine cabinet" and the purchase into the diary (date, pharmacy, price).</li>
       <li>Packs, with their photo, are in the encrypted backups. A pack that belongs to the whole family is never in a backup made for a circle; the pack of a person or pet in the circle is.</li>
     </ul>
   </details>

@@ -147,13 +147,15 @@
 
   <details>
     <summary>Wie lese ich den Mikrochip meines Tieres?</summary>
-    <p>Ab Version 1.1. Öffnen Sie das Profil des Tieres und bearbeiten Sie es. Tippen Sie neben der Mikrochipnummer auf die Schaltfläche, um sie mit der Kamera zu lesen, und fotografieren Sie das Etikett im Heimtierausweis. Prüfen Sie dann die gelesene Nummer. Das Foto dient nur zum Lesen der Nummer und wird nicht aufbewahrt.</p>
+    <p>Ab Version 1.1. Öffnen Sie das Profil des Tieres und bearbeiten Sie es. Tippen Sie neben der Mikrochipnummer auf die Schaltfläche, um sie mit der Kamera zu lesen, und fotografieren Sie den Heimtierausweis oder das Etikett mit dem Strichcode. Prüfen Sie dann die gelesene Nummer. Das Foto dient nur zum Lesen der Nummer und wird nicht aufbewahrt.</p>
+    <p>Ab Version 1.2 lässt sich auch die Nummer des Heimtierausweises von einem Foto ablesen: Tippen Sie auf «Aus dem Ausweis lesen» und bestätigen Sie die Nummer. Das Foto wird nicht aufbewahrt.</p>
   </details>
 
-  <details>
+  <details id="allergie">
     <summary>Kann ich Allergien in einer anderen Sprache zeigen?</summary>
+    <p>Ab Version 1.2. Bearbeiten Sie zuerst das Profil und tragen Sie die Allergien im Feld «Allergien» ein, eine pro Zeile. Medipop bewahrt sie auf, vergleicht sie aber nicht mit Medikamenten.</p>
     <ol>
-      <li>Ab Version 1.2. Tippen Sie auf der Seite der Person oder des Tieres im Feld «Allergien» auf «Text zum Übersetzen».</li>
+      <li>Tippen Sie auf der Seite der Person oder des Tieres im Feld «Allergien» auf «Text zum Übersetzen».</li>
       <li>Lesen Sie den Text und die Hinweise und setzen Sie dann das Häkchen bei «Verstanden: Ich prüfe den Text und die Übersetzung selbst».</li>
       <li>Mit «Kopieren» oder «Teilen» geben Sie den Text an den Übersetzer Ihrer Wahl weiter. Medipop löscht den kopierten Text innerhalb von 2 Minuten.</li>
       <li>Prüfen Sie, ob in der Übersetzung alle Zeilen in derselben Reihenfolge stehen. Lassen Sie sie möglichst von jemandem lesen, der die Sprache gut kennt. Zeigen Sie sie dann zusammen mit dem Originaltext.</li>
@@ -162,7 +164,7 @@
     <p><strong>Eine falsche Übersetzung kann gefährlich sein.</strong> Medipop übersetzt den Text nicht und prüft keine Übersetzungen. Medipop übernimmt keine Verantwortung und keine Haftung für Übersetzungen und vor allem nicht für Allergien: weder für die von Ihnen eingetragenen noch für Fehler oder fehlende Angaben noch für ihre Verwendung. Sie wählen den Übersetzer in eigener Verantwortung. Rechte, die gesetzlich nicht ausgeschlossen werden können, bleiben bestehen, zum Beispiel bei Personenschäden.</p>
   </details>
 
-  <details>
+  <details id="ricette">
     <summary>Wie füge ich ein Rezept hinzu?</summary>
     <p>Ab Version 1.2. Gehen Sie zu «Zum Tagebuch hinzufügen», «Rezept» und fügen Sie die Seiten hinzu, indem Sie sie fotografieren oder ein PDF importieren.</p>
     <ul>
@@ -170,6 +172,7 @@
       <li>Um den Strichcode wieder gross auf dem Bildschirm zu sehen, tippen Sie auf «Code zeigen».</li>
       <li>Bei einem verschriebenen Medikament öffnet «Behandlung anlegen» eine Behandlung mit diesem Medikament und der Dosis, wie sie im Rezept steht: Prüfen Sie beides. Die Uhrzeiten fügen Sie selbst hinzu. Medipop berechnet keine Dosen.</li>
       <li>Sie können das Rezept als PDF teilen. Das geteilte PDF ist nicht verschlüsselt: Wer es erhält, kann es lesen.</li>
+      <li>Wenn Sie ein Rezept bearbeiten, können Sie ändern, wem es gehört, wie bei einem Attest: Es geht mit seinen Seiten und Medikamenten an die andere Person über.</li>
       <li>Die Rezepte sind mit ihren Seiten wie alles andere in den verschlüsselten Sicherungen.</li>
     </ul>
     <p>Es ist eine persönliche Kopie: Ob eine Apotheke eine Kopie annimmt, hängt vom Land und von der Art des Rezepts ab. Bewahren Sie das Original auf.</p>
@@ -213,6 +216,7 @@
   <details>
     <summary>Wie füge ich einer Krankheit ein Medikament hinzu?</summary>
     <p>Öffnen Sie die Krankheit im Tagebuch und tippen Sie auf «Medikament hinzufügen»: Die Krankheit ist schon gewählt, und als Startdatum können Sie auch einen vergangenen oder künftigen Tag eintragen. Dieselbe Schaltfläche gibt es im Blatt jedes Medikaments, das mit dieser Krankheit verknüpft ist. Um ein Medikament ab einem bestimmten Tag zu beenden, öffnen Sie es und tippen Sie auf «An einem anderen Tag beendet»; wählen Sie dann den letzten Tag, an dem es eingenommen werden soll. Gab es nach diesem Tag Dosisänderungen, fragt Medipop Sie zuerst, ob sie entfernt werden sollen.</p>
+    <p>Um eine Behandlung zu wiederholen, ohne alles neu zu schreiben, nutzen Sie «Diese Behandlung wiederholen».</p>
   </details>
 
   <details>
@@ -230,14 +234,17 @@
     <p>Im Blatt der Krankheit finden Sie unter «Tag für Tag» in der Reihenfolge der Daten den Beginn der Krankheit, jedes begonnene Medikament mit seiner Dosis, jede Dosisänderung, die verknüpften Arztbesuche, den letzten Tag jedes Medikaments und das Ende der Krankheit. Dieselbe Geschichte erscheint im Blatt jedes verknüpften Medikaments. Tippen Sie auf die Zeile eines Medikaments, um es zu bearbeiten.</p>
   </details>
 
-  <details>
+  <details id="farmacia">
     <summary>Wie benutze ich die Hausapotheke?</summary>
-    <p>Ab Version 1.2. Gehen Sie zu Mehr, «Hausapotheke» und fügen Sie eine Packung hinzu. Sie können die Angaben eintippen oder von einem Foto ausgehen: Medipop liest auf dem Telefon, ohne Internet, den kleinen quadratischen Code auf der Packung (er enthält Produkt, Ablaufdatum und Charge) und, in Italien, auch den Strichcode des Aufklebers der Apotheke; findet es keinen von beiden, versucht es das aufgedruckte Ablaufdatum. Prüfen Sie immer, was gelesen wurde, bevor Sie speichern.</p>
+    <p>Ab Version 1.2. Gehen Sie zu Mehr, «Hausapotheke» und fügen Sie eine Packung hinzu. Sie können die Angaben eintippen oder von Fotos ausgehen: Medipop liest auf dem Telefon, ohne Internet, den Namen auf der Vorderseite der Packung, den aufgedruckten Code (den Strichcode, den kleinen quadratischen Code oder die gedruckten Zahlen, auch bei Packungen aus der Schweiz, Spanien, Deutschland und Österreich; in Italien auch den Aufkleber der Apotheke), das Ablaufdatum und die Charge. Der kleine quadratische Code enthält Produkt, Ablaufdatum und Charge. Findet Medipop keinen Code, versucht sie es mit dem aufgedruckten Ablaufdatum. Prüfen Sie immer, was gelesen wurde, bevor Sie speichern.</p>
     <ul>
-      <li>Zu jeder Packung: das Medikament, wem sie gehört (der ganzen Familie, einer Person oder einem Tier), das Ablaufdatum, die Charge, wie viel noch übrig ist, wo Sie sie aufbewahren und, wenn Sie möchten, ein Foto.</li>
-      <li>Die Liste zeigt zuerst die abgelaufenen Packungen, dann die, die innerhalb von 30 Tagen ablaufen. Sie erscheinen auch im Tab «Heute», unter «Läuft ab».</li>
+      <li>Zu jeder Packung: das Medikament, wem sie gehört (der ganzen Familie, einer Person oder einem Tier), das Ablaufdatum, die Charge, wie viel noch übrig ist, wo Sie sie aufbewahren und, wenn Sie möchten, Fotos (bis zu sechs: zum Beispiel die Vorderseite und die Seite mit dem Ablaufdatum).</li>
+      <li>Jede Packung zeigt ein Symbol für ihre Art (Tabletten, Kapseln, Brausetabletten, Säfte, Tropfen, Zäpfchen, Pulver und Beutel, Sprays, Aerosole und Inhalatoren, Cremes, Injektionen, Pflaster, Augen- und Ohrentropfen); Medipop schlägt die Art anhand des Namens des Medikaments vor, und Sie können sie ändern.</li>
+      <li>Ein einziges Suchfeld findet Packungen nach Name, Art (zum Beispiel «Säfte»), Person, Wirkstoff und Aufbewahrungsort sowie nach der Krankheit oder der Person der Behandlungen, bei denen dieses Medikament verwendet wurde.</li>
+      <li>Die Liste zeigt zuerst die abgelaufenen Packungen, dann die, die innerhalb von 30 Tagen ablaufen. Sie erscheinen auch im Tab «Heute», unter «Läuft ab». Ist das Ablaufdatum einer Packung überschritten, steht das auf ihrer Seite in einem deutlich sichtbaren Hinweis.</li>
       <li>Sie erhalten einen Hinweis 30 Tage vor dem Ablauf und einen am Tag selbst, mit einem allgemeinen Text, der das Medikament nie nennt. Für jede Packung lässt er sich ausschalten.</li>
       <li>Bei einer Packung tippen Sie auf «Behandlung beginnen».</li>
+      <li>Unter «Zum Tagebuch hinzufügen» führt «Medikament gekauft» durch dieselben Schritte. Medipop liest auch den auf der Packung gedruckten Preis und schlägt ihn im Preisfeld vor, zum Prüfen. Beim Speichern kommt die Packung in die «Hausapotheke» und der Kauf ins Tagebuch (Datum, Apotheke, Preis).</li>
       <li>Die Packungen sind mit ihrem Foto in den verschlüsselten Sicherungen. Eine Packung, die der ganzen Familie gehört, ist nie in einer für einen Kreis erstellten Sicherung; die Packung einer Person oder eines Tieres des Kreises schon.</li>
     </ul>
   </details>

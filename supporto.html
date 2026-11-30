@@ -147,13 +147,15 @@
 
   <details>
     <summary>Come leggo il microchip del mio animale?</summary>
-    <p>Dalla versione 1.1. Apri il profilo dell'animale e tocca «Modifica». Accanto a «Microchip» tocca «Leggi con la fotocamera» e fotografa l'etichetta del passaporto. Poi controlla il numero letto. La foto serve solo a leggere il numero e non viene conservata.</p>
+    <p>Dalla versione 1.1. Apri il profilo dell'animale e tocca «Modifica». Accanto a «Microchip» tocca «Leggi con la fotocamera» e fotografa il passaporto o l'etichetta con il codice a barre. Poi controlla il numero letto. La foto serve solo a leggere il numero e non viene conservata.</p>
+    <p>Dalla versione 1.2 si legge da una foto anche il numero del passaporto: tocca «Leggi dal passaporto» e conferma il numero. La foto non viene conservata.</p>
   </details>
 
-  <details>
+  <details id="allergie">
     <summary>Posso mostrare le allergie in un'altra lingua?</summary>
+    <p>Dalla versione 1.2. Prima modifica il profilo e scrivi le allergie nel campo «Allergie», una per riga. Medipop le conserva, ma non le confronta con i farmaci.</p>
     <ol>
-      <li>Dalla versione 1.2. Nella scheda della persona o dell'animale, nel riquadro «Allergie», tocca «Testo da tradurre».</li>
+      <li>Nella scheda della persona o dell'animale, nel riquadro «Allergie», tocca «Testo da tradurre».</li>
       <li>Leggi il testo e gli avvisi, poi spunta «Ho capito: controllo io il testo e la traduzione».</li>
       <li>Con «Copia» o «Condividi» passa il testo al traduttore che preferisci. Medipop cancella il testo copiato entro 2 minuti.</li>
       <li>Controlla che nella traduzione ci siano tutte le righe, nello stesso ordine. Se puoi, falla rileggere a chi conosce bene la lingua. Poi mostrala insieme al testo originale.</li>
@@ -162,7 +164,7 @@
     <p><strong>Una traduzione sbagliata può essere pericolosa.</strong> Medipop non traduce il testo e non controlla le traduzioni. Non si assume alcuna responsabilità per le traduzioni né, soprattutto, per le allergie: per quelle che scrivi, per eventuali errori o mancanze e per come vengono usate. Il traduttore lo scegli tu, sotto la tua responsabilità. Restano validi i diritti che la legge non permette di escludere, per esempio in caso di danni alla persona.</p>
   </details>
 
-  <details>
+  <details id="ricette">
     <summary>Come aggiungo una ricetta?</summary>
     <p>Dalla versione 1.2. Vai in «Aggiungi al diario», «Ricetta» e aggiungi le pagine fotografandole o importando un PDF.</p>
     <ul>
@@ -170,6 +172,7 @@
       <li>Per rivedere il codice a barre grande sullo schermo, tocca «Mostra il codice».</li>
       <li>Da un farmaco prescritto, «Crea il trattamento» apre un trattamento con quel farmaco e la dose com'è scritta nella ricetta: controllali. Gli orari li aggiungi tu. Medipop non calcola le dosi.</li>
       <li>Puoi condividere la ricetta come PDF. Il PDF condiviso non è cifrato: chi lo riceve può leggerlo.</li>
+      <li>Modificando una ricetta puoi cambiare di chi è, come per un certificato: passa all'altra persona con le sue pagine e i suoi farmaci.</li>
       <li>Le ricette, con le loro pagine, sono nelle copie cifrate come il resto.</li>
     </ul>
     <p>È una copia personale: se una farmacia accetta una copia dipende dal paese e dal tipo di ricetta. Conserva l'originale.</p>
@@ -213,6 +216,7 @@
   <details>
     <summary>Come aggiungo un farmaco a una malattia?</summary>
     <p>Apri la malattia nel diario e tocca «Aggiungi un farmaco»: la malattia è già scelta, e come data d'inizio puoi mettere anche un giorno passato o futuro. Lo stesso pulsante c'è nella scheda di ogni farmaco collegato a quella malattia. Per fermare un farmaco da un certo giorno, aprilo e tocca «Terminato in un altro giorno», poi scegli l'ultimo giorno in cui va preso. Se dopo quel giorno c'erano cambi di dose, Medipop ti chiede prima se toglierli.</p>
+    <p>Per rifare un trattamento senza riscrivere tutto, usa «Ripeti trattamento».</p>
   </details>
 
   <details>
@@ -230,14 +234,17 @@
     <p>Nella scheda della malattia, sotto «Giorno per giorno», trovi in ordine di data l'inizio della malattia, ogni farmaco iniziato con la sua dose, ogni cambio di dose, le visite collegate, l'ultimo giorno di ogni farmaco e la fine della malattia. La stessa storia compare nella scheda di ogni farmaco collegato. Tocca la riga di un farmaco per modificarlo.</p>
   </details>
 
-  <details>
+  <details id="farmacia">
     <summary>Come uso la farmacia di casa?</summary>
-    <p>Dalla versione 1.2. Vai in Altro, «Farmacia di casa» e aggiungi una confezione. Puoi scrivere i dati a mano o partire da una foto: Medipop legge sul telefono, senza internet, il piccolo codice quadrato stampato sulla confezione (porta prodotto, scadenza e lotto) e, in Italia, anche il codice a barre del bollino della farmacia; se non li trova, prova con la scadenza stampata. Controlla sempre quello che ha letto prima di salvare.</p>
+    <p>Dalla versione 1.2. Vai in Altro, «Farmacia di casa» e aggiungi una confezione. Puoi scrivere i dati a mano o partire da una o più foto: Medipop legge sul telefono, senza internet, il nome scritto sul davanti della scatola, il codice stampato sulla confezione (il codice a barre, il piccolo codice quadrato o i numeri stampati, anche sulle confezioni di Svizzera, Spagna, Germania e Austria; in Italia anche il bollino della farmacia), la scadenza e il lotto. Il piccolo codice quadrato contiene il prodotto, la scadenza e il lotto. Se non trova un codice, Medipop prova con la scadenza stampata. Controlla sempre quello che ha letto prima di salvare.</p>
     <ul>
-      <li>Per ogni confezione: il farmaco, di chi è (di tutta la famiglia, di una persona o di un animale), la scadenza, il lotto, quanto ne resta, dove la tieni e, se vuoi, una foto.</li>
-      <li>L'elenco mostra prima le confezioni scadute, poi quelle che scadono entro 30 giorni. Compaiono anche nella scheda «Oggi», sotto «In scadenza».</li>
+      <li>Per ogni confezione: il farmaco, di chi è (di tutta la famiglia, di una persona o di un animale), la scadenza, il lotto, quanto ne resta, dove la tieni e, se vuoi, le foto (fino a sei: per esempio il davanti e il lato con la scadenza).</li>
+      <li>Ogni confezione mostra un'icona per il tipo (compresse, capsule, compresse effervescenti, sciroppi, gocce, supposte, polveri e bustine, spray, aerosol e inalatori, creme, iniezioni, cerotti, gocce per occhi e orecchie): Medipop lo propone dal nome del farmaco e puoi cambiarlo.</li>
+      <li>Un solo campo di ricerca trova le confezioni per nome, tipo (per esempio «sciroppi»), persona, principio attivo e luogo in cui le tieni, e anche per la malattia o la persona dei trattamenti in cui quel farmaco è stato usato.</li>
+      <li>L'elenco mostra prima le confezioni scadute, poi quelle che scadono entro 30 giorni. Compaiono anche nella scheda «Oggi», sotto «In scadenza». Quando la scadenza di una confezione è passata, la sua pagina lo dice con un avviso ben visibile.</li>
       <li>Ricevi un avviso 30 giorni prima della scadenza e uno il giorno stesso, con un testo generico che non nomina mai il farmaco. Per ogni confezione puoi spegnerlo.</li>
       <li>Da una confezione tocca «Inizia un trattamento».</li>
+      <li>Da «Aggiungi al diario», «Farmaco acquistato» segue gli stessi passi. Medipop legge anche il prezzo stampato sulla scatola e te lo propone nel campo del prezzo, da controllare. Salvando, la confezione entra nella «Farmacia di casa» e l'acquisto nel diario (data, farmacia, prezzo).</li>
       <li>Le confezioni, con la loro foto, sono nelle copie cifrate. Una confezione «di tutta la famiglia» non è mai nella copia fatta per una cerchia; quella di una persona o di un animale della cerchia sì.</li>
     </ul>
   </details>

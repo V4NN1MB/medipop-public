@@ -147,13 +147,15 @@
 
   <details>
     <summary>Comment lire la puce de mon animal ?</summary>
-    <p>À partir de la version 1.1. Ouvrez le profil de l'animal et passez en modification. À côté du numéro de puce, touchez le bouton pour le lire avec l'appareil photo et photographiez l'étiquette du passeport. Vérifiez ensuite le numéro lu. La photo sert uniquement à lire le numéro et n'est pas conservée.</p>
+    <p>À partir de la version 1.1. Ouvrez le profil de l'animal et passez en modification. À côté du numéro de puce, touchez le bouton pour le lire avec l'appareil photo et photographiez le passeport ou l'étiquette à code-barres. Vérifiez ensuite le numéro lu. La photo sert uniquement à lire le numéro et n'est pas conservée.</p>
+    <p>À partir de la version 1.2, le numéro du passeport se lit aussi sur une photo : touchez « Lire depuis le passeport » et confirmez le numéro. La photo n'est pas conservée.</p>
   </details>
 
-  <details>
+  <details id="allergie">
     <summary>Puis-je montrer les allergies dans une autre langue ?</summary>
+    <p>À partir de la version 1.2. Commencez par modifier le profil et écrivez les allergies dans le champ « Allergies », une par ligne. Medipop les conserve, mais ne les compare pas avec les médicaments.</p>
     <ol>
-      <li>À partir de la version 1.2. Sur la page de la personne ou de l'animal, dans l'encadré « Allergies », touchez « Texte à traduire ».</li>
+      <li>Sur la page de la personne ou de l'animal, dans l'encadré « Allergies », touchez « Texte à traduire ».</li>
       <li>Lisez le texte et les avertissements, puis cochez « J'ai compris : je vérifie moi-même le texte et la traduction ».</li>
       <li>Avec « Copier » ou « Partager », transmettez le texte au traducteur de votre choix. Medipop efface le texte copié dans les 2 minutes.</li>
       <li>Vérifiez que toutes les lignes sont dans la traduction, dans le même ordre. Si possible, faites-la relire par une personne qui connaît bien la langue. Montrez-la ensuite avec le texte original.</li>
@@ -162,7 +164,7 @@
     <p><strong>Une mauvaise traduction peut être dangereuse.</strong> Medipop ne traduit pas le texte et ne vérifie pas les traductions. Medipop n'assume aucune responsabilité pour les traductions ni, surtout, pour les allergies : celles que vous écrivez, les erreurs ou oublis éventuels et l'usage qui en est fait. Vous choisissez le traducteur sous votre responsabilité. Les droits que la loi ne permet pas d'exclure restent valables, par exemple en cas de dommage corporel.</p>
   </details>
 
-  <details>
+  <details id="ricette">
     <summary>Comment ajouter une ordonnance ?</summary>
     <p>À partir de la version 1.2. Allez dans « Ajouter au journal », « Ordonnance » et ajoutez les pages en les photographiant ou en important un PDF.</p>
     <ul>
@@ -170,6 +172,7 @@
       <li>Pour revoir le code-barres en grand sur l'écran, touchez « Afficher le code ».</li>
       <li>À partir d'un médicament prescrit, « Créer le traitement » ouvre un traitement avec ce médicament et la dose telle qu'elle est écrite dans l'ordonnance : vérifiez-les. Vous ajoutez les horaires vous-même. Medipop ne calcule pas les doses.</li>
       <li>Vous pouvez partager l'ordonnance en PDF. Le PDF partagé n'est pas chiffré : celui qui le reçoit peut le lire.</li>
+      <li>Quand vous modifiez une ordonnance, vous pouvez changer à qui elle est, comme pour un certificat : elle passe à l'autre personne avec ses pages et ses médicaments.</li>
       <li>Les ordonnances, avec leurs pages, sont dans les sauvegardes chiffrées comme le reste.</li>
     </ul>
     <p>C'est une copie personnelle : qu'une pharmacie accepte ou non une copie dépend du pays et du type d'ordonnance. Gardez l'original.</p>
@@ -213,6 +216,7 @@
   <details>
     <summary>Comment ajouter un médicament à une maladie ?</summary>
     <p>Ouvrez la maladie dans le journal et touchez « Ajouter un médicament » : la maladie est déjà choisie, et comme date de début vous pouvez aussi mettre un jour passé ou futur. Le même bouton se trouve dans la fiche de chaque médicament lié à cette maladie. Pour arrêter un médicament à partir d'un certain jour, ouvrez-le et touchez « Terminé un autre jour », puis choisissez le dernier jour où il doit être pris. S'il y avait des changements de dose après ce jour, Medipop vous demande d'abord si vous voulez les supprimer.</p>
+    <p>Pour refaire un traitement sans tout réécrire, utilisez « Répéter ce traitement ».</p>
   </details>
 
   <details>
@@ -230,14 +234,17 @@
     <p>Dans la fiche de la maladie, sous « Jour après jour », vous trouvez, par ordre de date, le début de la maladie, chaque médicament commencé avec sa dose, chaque changement de dose, les consultations liées, le dernier jour de chaque médicament et la fin de la maladie. La même histoire apparaît dans la fiche de chaque médicament lié. Touchez la ligne d'un médicament pour le modifier.</p>
   </details>
 
-  <details>
+  <details id="farmacia">
     <summary>Comment utiliser la pharmacie familiale ?</summary>
-    <p>À partir de la version 1.2. Allez dans Plus, « Pharmacie familiale » et ajoutez une boîte. Vous pouvez saisir les données ou partir d'une photo : Medipop lit sur le téléphone, sans internet, le petit code carré imprimé sur la boîte (il indique le produit, la date d'expiration et le lot) et, en Italie, aussi le code-barres de la vignette de la pharmacie ; s'il ne trouve ni l'un ni l'autre, il essaie avec la date d'expiration imprimée. Vérifiez toujours ce qui a été lu avant d'enregistrer.</p>
+    <p>À partir de la version 1.2. Allez dans Plus, « Pharmacie familiale » et ajoutez une boîte. Vous pouvez saisir les données ou partir d'une ou plusieurs photos : Medipop lit sur le téléphone, sans internet, le nom écrit sur le devant de la boîte, le code imprimé sur la boîte (le code-barres, le petit code carré ou les chiffres imprimés, aussi sur les boîtes de Suisse, d'Espagne, d'Allemagne et d'Autriche ; en Italie aussi la vignette de la pharmacie), la date d'expiration et le lot. Le petit code carré indique le produit, la date d'expiration et le lot. Si Medipop ne trouve pas de code, elle essaie avec la date d'expiration imprimée. Vérifiez toujours ce qui a été lu avant d'enregistrer.</p>
     <ul>
-      <li>Pour chaque boîte : le médicament, à qui elle est (à toute la famille, à une personne ou à un animal), la date d'expiration, le lot, ce qu'il en reste, l'endroit où vous la rangez et, si vous le voulez, une photo.</li>
-      <li>La liste montre d'abord les boîtes expirées, puis celles qui expirent dans les 30 jours. Elles apparaissent aussi dans l'onglet « Aujourd'hui », sous « Bientôt expirés ».</li>
+      <li>Pour chaque boîte : le médicament, à qui elle est (à toute la famille, à une personne ou à un animal), la date d'expiration, le lot, ce qu'il en reste, l'endroit où vous la rangez et, si vous le voulez, des photos (jusqu'à six : par exemple le devant et le côté avec la date d'expiration).</li>
+      <li>Chaque boîte affiche une icône selon son type (comprimés, gélules, comprimés effervescents, sirops, gouttes, suppositoires, poudres et sachets, sprays, aérosols et inhalateurs, crèmes, injections, patchs, gouttes pour les yeux et les oreilles) : Medipop propose le type d'après le nom du médicament et vous pouvez le changer.</li>
+      <li>Un seul champ de recherche retrouve les boîtes par nom, type (par exemple « sirops »), personne, substance active et endroit où vous les rangez, et aussi par la maladie ou la personne des traitements où ce médicament a été utilisé.</li>
+      <li>La liste montre d'abord les boîtes expirées, puis celles qui expirent dans les 30 jours. Elles apparaissent aussi dans l'onglet « Aujourd'hui », sous « Bientôt expirés ». Quand la date d'expiration d'une boîte est dépassée, sa page l'indique dans un avis bien visible.</li>
       <li>Vous recevez un avis 30 jours avant l'expiration et un le jour même, avec un texte général qui ne nomme jamais le médicament. Vous pouvez le désactiver pour chaque boîte.</li>
       <li>Depuis une boîte, touchez « Commencer un traitement ».</li>
+      <li>Depuis « Ajouter au journal », « Médicament acheté » suit les mêmes étapes. Medipop lit aussi le prix imprimé sur la boîte et vous le propose dans le champ du prix, à vérifier. À l'enregistrement, la boîte entre dans la « Pharmacie familiale » et l'achat dans le journal (date, pharmacie, prix).</li>
       <li>Les boîtes, avec leur photo, sont dans les sauvegardes chiffrées. Une boîte qui est à toute la famille n'est jamais dans une sauvegarde faite pour un cercle ; la boîte d'une personne ou d'un animal du cercle, si.</li>
     </ul>
   </details>

@@ -35,7 +35,7 @@
 <div class="wrap narrow doc">
 <div class="sheet">
   <h1>Datenschutzerklärung</h1>
-  <p class="muted">Letzte Aktualisierung: 29. November 2026. Die italienische Fassung ist das Original; dies ist eine Übersetzung.</p>
+  <p class="muted">Letzte Aktualisierung: 30. November 2026. Die italienische Fassung ist das Original; dies ist eine Übersetzung.</p>
 
   <p class="lead">Kurz gesagt: Die Daten, die Sie in Medipop schreiben, bleiben verschlüsselt auf Ihrem Telefon. Der Entwickler erhält sie nicht, kann sie nicht lesen und hat keinen Server, auf dem er sie aufbewahren könnte. Das Einzige, was ihn erreichen kann, ist eine E-Mail, die Sie ihm selbst schreiben.</p>
 
@@ -43,7 +43,7 @@
   <p>Medipop wird von Vanni M. entwickelt, einem einzelnen Entwickler. Kontakt für Datenschutz und Support: <strong>medipop.app@gmail.com</strong>.</p>
 
   <h2>Die Daten, die Sie in der App eingeben</h2>
-  <p>Medipop bewahrt auf, was Sie schreiben: Personen und Tiere, Krankheiten, Arztbesuche, Behandlungen, Impfungen, gekaufte Medikamente, Notizen und, ab Version 1.1, ärztliche Atteste mit den Fotos ihrer Seiten, Karten mit den Fotos beider Seiten und, ab Version 1.2, Rezepte mit den Fotos ihrer Seiten sowie Packungen der Hausapotheke mit ihren Fotos. Das sind Gesundheitsdaten, und deshalb behandelt die App sie mit besonderer Sorgfalt:</p>
+  <p>Medipop bewahrt auf, was Sie schreiben oder zum Import auswählen: Personen und Tiere, Krankheiten, Arztbesuche, Behandlungen, Impfungen, gekaufte Medikamente, Notizen und, ab Version 1.1, ärztliche Atteste mit den Fotos ihrer Seiten, Karten mit den Fotos beider Seiten und, ab Version 1.2, Rezepte mit den Fotos ihrer Seiten sowie Packungen der Hausapotheke mit ihren Fotos. Das sind Gesundheitsdaten, und deshalb behandelt die App sie mit besonderer Sorgfalt:</p>
   <ul>
     <li>Sie bleiben <strong>nur auf Ihrem Telefon</strong>, in einer verschlüsselten Datenbank (AES-256, SQLCipher);</li>
     <li>die App hat <strong>keinen Internetzugriff</strong> (sie hat nicht die Berechtigung, sich zu verbinden) und hat weder ein Konto noch einen Server;</li>
@@ -51,6 +51,8 @@
     <li>der Schlüssel, der sie öffnet, wird vom System des Telefons (Android Keystore, iOS-Schlüsselbund) und von einem Wiederherstellungscode verwahrt, den nur Sie kennen. Der Entwickler hat weder den Schlüssel noch den Code.</li>
   </ul>
   <p>Da Sie diese Daten ausschliesslich zu persönlichen oder familiären Zwecken verarbeiten (die Akte Ihrer Familie), verarbeitet sie nicht der Entwickler: Das Datenschutzrecht findet auf diese Nutzung keine Anwendung (Artikel 2 Absatz 2 Buchstabe c der Verordnung (EU) 2016/679, DSGVO; Artikel 2 Absatz 2 Buchstabe a des schweizerischen Bundesgesetzes über den Datenschutz, nDSG). Der Entwickler <strong>verarbeitet keine personenbezogenen Daten der Nutzer der App</strong>, ausser den unten beschriebenen E-Mails.</p>
+
+  <p>Medipop gibt keine medizinischen Ratschläge und schlägt keine Dosierungen vor. Nie, in keinem Land.</p>
 
   <h3>Für wen</h3>
   <p>Medipop ist für Ihren eigenen Haushalt gedacht: die Menschen und Tiere, mit denen Sie zusammenleben. Die Gesundheitsdokumente der eigenen Familie auf dem eigenen Telefon aufzubewahren, ist eine persönliche Nutzung. Verwenden Sie Medipop nicht für die Dokumente von Angestellten, von Sportlerinnen und Sportlern eines Vereins oder von Patienten. Bei einer anderen erwachsenen Person der Familie sprechen Sie sich vorher mit ihr ab.</p>
@@ -91,6 +93,17 @@
 
   <h3>Packungsbeilagen und offizielle Websites (ab Version 1.2)</h3>
   <p>Medipop enthält keine Packungsbeilagen, und die App selbst hat keinen Netzzugriff. Die Schaltfläche «Packungsbeilage (offizielle Website)» lässt die App nicht ins Netz gehen: Sie bittet den Browser des Telefons, die Website einer öffentlichen Arzneimittelbehörde zu öffnen (AIFA, Swissmedic, AEMPS, die öffentliche französische Arzneimitteldatenbank oder EMA), die ein Dritter ist. Bevor sie sich öffnet, sagt Medipop Ihnen das. Diese Website erhält, was jede Website erhält: die verlangte Seite, nämlich die des Medikaments, und Ihre IP-Adresse, und sie verarbeitet sie nach ihren eigenen Regeln. Medipop fügt nichts über Sie oder Ihre Familie hinzu.</p>
+
+  <h3>Das Land (ab Version 1.2)</h3>
+  <p>Medipop liest die Zeitzone und die Sprachregion des Telefons, nur auf dem Telefon, um die Reihenfolge der Listen, das zuerst vorgeschlagene Datum und die Währung zu wählen. Sie nutzt kein GPS und kennt Ihren Standort nicht. Das Land, das Sie unter Mehr, Land wählen, wird nur auf diesem Telefon gespeichert und ist nicht in den Sicherungen.</p>
+
+  <h3>Amerikanische Gesundheitszusammenfassung (ab Version 1.2)</h3>
+  <p>Wenn als Land «Vereinigte Staaten» eingestellt ist, finden Sie unter Mehr «Gesundheitszusammenfassung (USA)», um eine Zusammenfassung von Gesundheitsdaten im Standardformat C-CDA zu importieren oder zu exportieren.</p>
+  <ul>
+    <li><strong>Import</strong>: Die Datei, die Sie wählen, wird auf dem Telefon gelesen, ohne Internet. Die temporäre Kopie, die das Telefon zum Öffnen anlegt, wird gelöscht. Gespeichert wird nur, was Sie auswählen. Um Ihnen die Person vorzuschlagen, vergleicht Medipop auf dem Telefon den Namen und das Geburtsdatum in der Datei mit denen der gespeicherten Personen.</li>
+    <li><strong>Export</strong>: Die Datei wird nur erstellt, wenn Sie es verlangen, und dort gespeichert, wo Sie es bestimmen. <strong>Sie ist nicht verschlüsselt</strong>: Wer sie öffnet, kann sie lesen. Sie kann Name, Geburtsdatum und Geschlecht der Person enthalten, Medikamente mit der Dosis, wie sie geschrieben steht, Krankheiten, Impfungen und Arztbesuche (diese vier Gruppen wählen Sie selbst), aber keine Allergien und keine Notizen.</li>
+  </ul>
+  <p>Was Sie danach mit der Datei tun, liegt bei Ihnen.</p>
 
   <h2>Die Sicherungen</h2>
   <p>Eine Sicherung ist eine verschlüsselte Datei <code>.medipop</code>. Sie erstellen sie, und Sie bestimmen, wohin sie geht: das Speicherfenster des Telefons oder das Teilen-Menü (WhatsApp, E-Mail, Drive...). Medipop sendet sie nicht von selbst an jemanden. Die Datei ist verschlüsselt: Wer sie erhält, öffnet sie nur mit Medipop und Ihrem Wiederherstellungscode oder dem Familiencode. Ab diesem Moment steht die Datei unter der Kontrolle des von Ihnen gewählten Dienstes (zum Beispiel Ihres E-Mail-Anbieters oder Ihrer Cloud) und seiner Bedingungen; wer den Dienst betreibt, kann sehen, dass die Datei existiert, wie gross sie ist und an wen Sie sie gesendet haben, aber nicht den Inhalt. Die Sicherungen, die Sie erstellen, bleiben dort, wo Sie sie abgelegt haben, bis Sie sie löschen.</p>

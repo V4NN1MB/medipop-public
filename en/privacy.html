@@ -35,7 +35,7 @@
 <div class="wrap narrow doc">
 <div class="sheet">
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated: 29 November 2026. The Italian version is the original; this is a translation.</p>
+  <p class="muted">Last updated: 30 November 2026. The Italian version is the original; this is a translation.</p>
 
   <p class="lead">In short: the data you type into Medipop stays on your phone, encrypted. The developer does not receive it, cannot read it and has no server to keep it on. The only thing that can reach the developer is an e-mail that you decide to write.</p>
 
@@ -43,7 +43,7 @@
   <p>Medipop is developed by Vanni M., an individual developer. Contact for privacy and support: <strong>medipop.app@gmail.com</strong>.</p>
 
   <h2>The data you enter in the app</h2>
-  <p>Medipop stores what you type: people and pets, illnesses, visits, treatments, vaccinations, medicines bought, notes and, from version 1.1, medical certificates with the photos of their pages, cards with the photos of both sides and, from version 1.2, prescriptions with the photos of their pages and the packs in the medicine cabinet with their photos. This is health data, so the app handles it with particular care:</p>
+  <p>Medipop stores what you type or choose to import: people and pets, illnesses, visits, treatments, vaccinations, medicines bought, notes and, from version 1.1, medical certificates with the photos of their pages, cards with the photos of both sides and, from version 1.2, prescriptions with the photos of their pages and the packs in the medicine cabinet with their photos. This is health data, so the app handles it with particular care:</p>
   <ul>
     <li>it stays <strong>only on your phone</strong>, in an encrypted database (AES-256, SQLCipher);</li>
     <li>the app <strong>has no internet access</strong> (it does not have the permission to connect), no account and no server;</li>
@@ -51,6 +51,8 @@
     <li>the key that opens it is held by the phone's system (Android Keystore, iOS Keychain) and by a recovery code that only you know. The developer has neither the key nor the code.</li>
   </ul>
   <p>Because you process this data for purely personal or household purposes (your family's records), the developer is not the one processing it, and data protection law does not apply to that use (Article 2(2)(c) of Regulation (EU) 2016/679, GDPR; Article 2(2)(a) of the Swiss Federal Act on Data Protection, nFADP). The developer <strong>does not process personal data of the app's users</strong>, except for the e-mails described below.</p>
+
+  <p>Medipop gives no medical advice and does not suggest doses. Never, in any country.</p>
 
   <h3>Who it is for</h3>
   <p>Medipop is made for your own household: the people and pets you live with. Keeping your own family's health documents on your own phone is a personal use. Do not use Medipop for the documents of employees, of the athletes of a club or of patients. For another adult in the family, agree with them first.</p>
@@ -91,6 +93,17 @@
 
   <h3>Package leaflets and official sites (from version 1.2)</h3>
   <p>Medipop contains no package leaflets, and the app itself has no network access. The "Package leaflet (official site)" button does not make the app connect: it asks the phone's browser to open the site of a public medicines agency (AIFA, Swissmedic, AEMPS, the French public medicines database or EMA), which is a third party. Before opening it, Medipop tells you so. That site receives what any site receives: the page asked for, which is the page of the medicine, and your IP address, and it handles them under its own rules. Medipop adds nothing about you or your family.</p>
+
+  <h3>Country (from version 1.2)</h3>
+  <p>Medipop reads the phone's time zone and language region, only on the phone, to choose the order of the lists, which date to offer first and the currency. It does not use GPS and does not know your location. The country you choose in More, Country is saved only on that phone and is not in the backups.</p>
+
+  <h3>American health summary (from version 1.2)</h3>
+  <p>If the country is "United States", in More you find "Health summary (USA)", to import or export a summary of health data in the standard C-CDA format.</p>
+  <ul>
+    <li><strong>Import</strong>: the file you choose is read on the phone, without internet. The temporary copy the phone makes to open it is deleted. Only what you choose is saved. To suggest the person, Medipop compares on the phone the name and birth date in the file with those of the people already saved.</li>
+    <li><strong>Export</strong>: the file is created only when you ask and is saved where you choose. <strong>It is not encrypted</strong>: anyone who opens it can read it. It can contain the person's name, birth date and sex, medicines with the dose as written, illnesses, vaccinations and visits (you choose these four groups), but not allergies or notes.</li>
+  </ul>
+  <p>What you do with the file afterwards is up to you.</p>
 
   <h2>Backups</h2>
   <p>A backup is an encrypted <code>.medipop</code> file. You create it and you choose where it goes: the phone's save dialog, or the share sheet (WhatsApp, mail, Drive...). Medipop does not send it to anyone by itself. The file is encrypted: whoever receives it can open it only with Medipop and your recovery code or the family code. From then on the file is under the control of the service you chose (for example your mail or cloud) and its terms; the service can see that the file exists, its size and who you sent it to, but not its contents. Backups you create stay where you put them until you delete them.</p>
